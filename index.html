@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Desafio 01</title>
+    <title>DevWeb-Desafio</title>
     <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -25,10 +25,18 @@
 
     <main class="container">
         <section class="hero">
-            <h1>Desafio 01</h1>
+            <h1>Desafio 01 — Davi Anjos</h1>
             <p class="subtitle">
-                Uma atividade rápida para praticar HTML, CSS básico e uma pequena interação com JavaScript.
+                Uma atividade prática desenvolvida para exercitar conceitos fundamentais de HTML,
+                CSS e interações básicas com JavaScript, reforçando a organização do código e as
+                boas práticas de desenvolvimento web.
             </p>
+            <ol>
+                <li>Não realizar commits diretamente na branch main.</li>
+                <li>Trabalhar sempre em uma branch própria criada a partir do fork.</li>
+                <li>Enviar as melhorias por meio de um único Pull Request.</li>
+                <li>Realizar um commit separado para cada alteração implementada.</li>
+            </ol>
             <div class="hero-actions">
                 <a class="btn" href="#entrega">Como entregar</a>
                 <button class="btn btn-ghost" type="button">Ver aviso</button>
@@ -94,10 +102,58 @@
                 simples.
             </p>
         </section>
+        
+        <section class="card" id="tabela">
+            <h2>Tabela de Pontuação</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Desafio</th>
+                        <th>Ponto</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Atualizar título da página</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Alterar texto do H1</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Adicionar parágrafo de descrição</td>
+                        <td>1</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section class="card" id="contato">
+            <h2>Contato</h2>
+            <p>
+                Para mais informações sobre o desafio, entre em contato pelo e-mail:
+                <a href="mailto:contato@gti-uniaene.edu.br">
+                    contato@gti-uniaene.edu.br
+                </a>
+            </p>
+        </section>
 
         <footer class="footer">
             <span class="muted">UNIAENE GTI • Desafio 01</span>
+            <p>Projeto baseado no repositório da turma —
+                <a href="https://github.com/UNIAENE-GTI/01-GTIDevWeb"
+                    target="_blank">
+                    Ver no Github
+                </a>
+            </p>
+            <p>
+                <img src="github.png" style="width: 200px; alt="Logotipo do GitHub representando o repositório
+                     do desafio de desenvolvimento web" >
+                    </p>
         </footer>
+        <button id="btnAlerta">Clique aqui</button>
     </main>
 
     <script src="scripts.js"></script>
