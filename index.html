@@ -4,7 +4,8 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Desafio 01</title>
+    <!-- 1. Título da aba alterado -->
+    <title>Desafio 01 De Marlon</title>
     <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -18,26 +19,31 @@
             <nav class="nav">
                 <a href="#regras">Regras</a>
                 <a href="#tarefas">Tarefas</a>
-                <a href="#entrega">Entrega</a>
+                <a href="#pontuacao">Pontuação</a>
+                <a href="#contato">Contato</a>
             </nav>
         </div>
     </header>
 
     <main class="container">
         <section class="hero">
-            <h1>Desafio 01</h1>
+            <!-- 2. H1 alterado -->
+            <h1>Marlon e seu Desafio 01</h1>
+            <!-- 3. Parágrafo de descrição -->
             <p class="subtitle">
-                Uma atividade rápida para praticar HTML, CSS básico e uma pequena interação com JavaScript.
+                O objetivo deste desafio é praticar HTML, CSS e JavaScript por meio de pequenas melhorias
+                em uma página já estruturada. Cada item concluído corretamente vale pontos e será avaliado via Pull Request.
             </p>
             <div class="hero-actions">
                 <a class="btn" href="#entrega">Como entregar</a>
-                <button class="btn btn-ghost" type="button">Ver aviso</button>
+                <!-- Botão que aciona o alerta com JS -->
+                <button id="btnAlerta" class="btn btn-ghost" type="button">Clique aqui</button>
             </div>
         </section>
 
+        <!-- 4. Lista ordenada de regras -->
         <section class="card" id="regras">
             <h2>Regras</h2>
-
             <ol class="muted">
                 <li><strong>Proibido commitar na branch <code>main</code>.</strong> Quem commitar na <code>main</code>
                     será desclassificado.</li>
@@ -47,35 +53,101 @@
                 <li>Cada melhoria concluída vale <strong>1 ponto</strong>.</li>
                 <li>Mantenha suas alterações pequenas e claras. Prefira vários PRs curtos em vez de um PR gigante.</li>
             </ol>
-
-            <p class="muted" style="margin-top: 10px;">
-                Dica: use mensagens de commit objetivas, por exemplo: <code>feat: ajustar título</code> ou
-                <code>style: melhorar espaçamento</code>.
+            <!-- 5. Link para o repositório -->
+            <p class="muted" style="margin-top: 14px;">
+                 Repositório da turma: 
+                <a href="https://github.com/uniaene-gti/desafio-01" target="_blank" rel="noopener">
+                    github.com/uniaene-gti/desafio-01
+                </a>
             </p>
         </section>
 
-        <section class="card" id="tarefas">
-            <h2>Tarefas</h2>
+        <!-- 6. Imagem com texto alternativo -->
+        <section class="card">
+            <h2>Identidade visual</h2>
+            <img 
+                src="https://placehold.co/600x200/0b1020/6ee7ff?text=Desafio+01+-+GTI" 
+                alt="Banner do Desafio 01 da turma GTI UNIAENE, com fundo escuro e texto azul claro."
+                style="max-width:100%; border-radius:12px; border:1px solid var(--border);"
+            />
+        </section>
 
+        <!-- 7. Seção Contato -->
+        <section class="card" id="contato">
+            <h2>Contato</h2>
             <p class="muted">
-                Complete o máximo de melhorias possível. Cada item concluído e validado no PR soma 1 ponto.
+                Em caso de dúvidas sobre o desafio, entre em contato com o professor ou monitor:
             </p>
-
-            <ul class="muted" style="margin-top: 10px;">
-                <li>Atualizar textos e estruturas da página usando HTML.</li>
-                <li>Adicionar elementos básicos (lista, link, imagem, tabela) de forma organizada.</li>
-                <li>Fazer um ajuste simples de estilo no CSS (cores, fonte, espaçamento).</li>
-                <li>Implementar uma interação simples com JavaScript (nível iniciante).</li>
-            </ul>
-
-            <p class="muted" style="margin-top: 10px;">
-                Critério: a mudança precisa ser visível e fazer sentido. “Mudanças aleatórias” podem não ser pontuadas.
+            <p style="margin-top:8px;">
+                <strong> E-mail:</strong> 
+                <a href="mailto:gti.desafios@uniaene.edu">gti.desafios@uniaene.edu</a>
             </p>
         </section>
 
+        <!-- 8. Tabela de pontuação completa -->
+<section class="card" id="pontuacao">
+    <h2>Pontuação</h2>
+    <table style="width:100%; border-collapse: collapse; color: var(--text);">
+        <thead>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <th style="text-align: left; padding: 8px 0;">Desafio</th>
+                <th style="text-align: left; padding: 8px 0;">Ponto</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 8px 0;">Trocar o título da aba do navegador</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 8px 0;">Alterar o texto do H1 (título principal)</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 8px 0;">Adicionar um parágrafo de descrição</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 8px 0;">Adicionar uma lista ordenada de regras</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 8px 0;">Adicionar um link para o repositório</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 8px 0;">Adicionar uma imagem com texto alternativo</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 8px 0;">Criar uma seção "Contato"</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 8px 0;">Adicionar uma tabela simples</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 8px 0;">CSS: mudar cor de fundo e fonte</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px 0;">JS: alert ao clicar no botão "clique aqui"</td>
+                <td style="padding: 8px 0;">1</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr style="border-top: 2px solid var(--border);">
+                <td style="padding: 10px 0; font-weight: bold;">Total de pontos possíveis</td>
+                <td style="padding: 10px 0; font-weight: bold;">10</td>
+            </tr>
+        </tfoot>
+    </table>
+</section>
+
+        <!-- Seção de entrega -->
         <section class="card" id="entrega">
             <h2>Entrega</h2>
-
             <ol class="muted">
                 <li>Faça um <strong>fork</strong> do repositório (se estiver usando o fluxo de fork).</li>
                 <li>Crie uma branch própria: <code>git checkout -b feat/seu-nome</code>.</li>
@@ -83,16 +155,6 @@
                 <li>Envie sua branch: <code>git push -u origin feat/seu-nome</code>.</li>
                 <li>Abra um <strong>Pull Request</strong> descrevendo exatamente o que você fez.</li>
             </ol>
-
-            <p class="muted" style="margin-top: 10px;">
-                No texto do PR, informe os itens que você concluiu (ex.: “Concluí 3 melhorias: título, lista de regras e
-                tabela de pontos”).
-            </p>
-
-            <p class="muted" style="margin-top: 10px;">
-                Para testar localmente, você pode abrir o <code>index.html</code> no navegador ou usar um servidor local
-                simples.
-            </p>
         </section>
 
         <footer class="footer">
